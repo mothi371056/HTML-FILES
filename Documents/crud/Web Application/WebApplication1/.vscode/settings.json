@@ -1,0 +1,21 @@
+{
+    "sqltools.connections": [
+        {
+            "mysqlOptions": {
+                "authProtocol": "default"
+            },
+            "previewLimit": 50,
+            "server": "localhost",
+            "port": 3306,
+            "driver": "MySQL",
+            "database": "exp7",
+            "username": "Muntasir",
+            "password": "1q2w3e4r",
+            "name": "Muntasir"
+        }
+    ],
+    "java.project.referencedLibraries": [
+        "lib/**/*.jar",
+        "c:\\Users\\munta\\OneDrive\\Desktop\\desktop folders\\JAVA\\mysql-connector-java-8.0.30.jar"
+    ]
+}

@@ -1,0 +1,37 @@
+					C++:
+					----
+
+
+->c++ is the succesor of c.
+->it is advance of c.
+->its was in a develpment stage in early in 1980's at bell larboratory.
+->first reaslise was in year in the yaer of 1985.
+->develpment by "bjame stroustrup" at bell labs in early 1980's.
+->used to build high performance applictions.
+-
+USE OF C++
+->objected oriented
+->speed
+->rich library support
+->c++
+
+					INHERITANCE:
+										
+ Father									father								^     																													->hierachical inheritance
+   |   ->single inheritance      				son              daughter              
+  son
+        
+
+grandfather
+^
+|
+Father    ->multilevel inhertance
+^
+|
+son
+
+
+
+
+
+

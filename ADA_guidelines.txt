@@ -1,0 +1,263 @@
+
+AMERICAN DIABETES ASSOCIATION - STANDARDS OF CARE (ENHANCED)
+
+SECTION 1 - GLYCEMIC TARGETS
+Target Ranges for Nonpregnant Adults
+Primary Targets
+* Fasting plasma glucose - 80-130 mg/dL
+* Peak postprandial glucose (2 hours after meal) - <180 mg/dL
+* HbA1c - <7.0% (reflects 3-month average glucose ~154 mg/dL)
+
+Individualized HbA1c Goals
+* <6.5% - Newly diagnosed, young adults, no CVD, long life expectancy
+* <8.0% - History of severe hypoglycemia, advanced complications, limited life expectancy, elderly
+* Pregnancy - <6.0% if achievable without hypoglycemia
+
+RED FLAG THRESHOLDS
+CRITICAL - Immediate Medical Attention Required
+* Fasting glucose >250 mg/dL with symptoms (extreme thirst, frequent urination, blurred vision)
+* Random glucose >400 mg/dL at any time
+* Presence of ketones (fruity breath, nausea, vomiting, confusion)
+
+URGENT - Same-Day Healthcare Provider Contact
+* Persistent readings >180 mg/dL for 3 or more consecutive readings
+* Fasting glucose consistently >150 mg/dL for 3 or more days
+* Unexplained pattern changes in glucose levels
+
+HYPOGLYCEMIA ALERTS
+* Level 1 - Glucose <70 mg/dL - Take action, consume 15g fast-acting carbohydrates
+* Level 2 - Glucose <54 mg/dL - Serious hypoglycemia, treat immediately
+* Level 3 - Severe cognitive impairment, requires assistance
+* Rule of 15 - 15g carbs, wait 15 minutes, recheck, repeat if still <70 mg/dL
+
+Time in Range (TIR) - If using CGM
+* Target - >70% time in range (70-180 mg/dL)
+* <4% time below range (<70 mg/dL)
+* <25% time above range (>180 mg/dL)
+
+
+SECTION 2 - NUTRITION THERAPY
+Medical Nutrition Therapy (MNT) Overview
+* Recommendation - MNT required for all diabetes patients
+* Effectiveness - Reduces HbA1c by 0.5-2.0%
+* Provider - Registered Dietitian Nutritionist with diabetes expertise
+* Frequency - Initial visit plus 3-4 follow-ups in first year, then annually
+
+CARBOHYDRATE RECOMMENDATIONS
+Glycemic Index Strategy
+* Emphasize low GI foods (≤55) - Lentils, oats, quinoa, most vegetables
+* Limit high GI foods (≥70) - White bread, white rice, sugary cereals
+* Impact - Low GI foods reduce postprandial spike by 20-30%
+
+Carbohydrate Intake
+* Per meal - 45-60g for most adults (individualized)
+* Counting method - 1 carb choice = 15g
+* Distribution - Consistent timing and amounts improve control
+
+Foods to Limit
+* Refined carbohydrates - White flour products, white rice, sugary cereals
+* Added sugars - <10% of total daily calories (<25g women, <36g men)
+* Sugar-sweetened beverages - Regular soda, sweetened juice, energy drinks
+* Effect of elimination - Can reduce HbA1c by 0.3-0.5%
+
+FIBER RECOMMENDATIONS
+Daily Targets
+* Minimum - 25-30g per day (women 25g, men 30g)
+* Optimal - 35-40g per day
+* Clinical benefit - Each 10g increase equals ~0.25% HbA1c reduction
+
+Fiber Types and Sources
+* Soluble fiber (10-15g daily) - Oats, beans, apples, chia seeds
+* Mechanism - Slows glucose absorption, lowers cholesterol
+* Insoluble fiber (15-20g daily) - Whole grains, vegetables, nuts
+ * Benefit - Improves satiety and digestive health
+
+High-Fiber Foods
+* Legumes - Lentils 15.6g per cup, black beans 15g per cup
+* Vegetables - Artichoke 10g each, broccoli 5g per cup
+* Fruits - Raspberries 8g per cup, pears 5.5g each
+* Whole grains - Steel-cut oats 4g per cup, quinoa 5g per cup
+
+FOODS TO EMPHASIZE
+Non-Starchy Vegetables
+* Unlimited portions
+* Fill half plate at each meal
+* Examples - Leafy greens, broccoli, cauliflower, peppers, tomatoes, mushrooms
+* Carbohydrates - 1-6g per cup
+
+Whole Grains
+* 3-5 servings daily
+* Serving - ½ cup cooked equals 15g carbohydrate
+* Examples - Brown rice, quinoa, steel-cut oats, barley
+
+Legumes
+* 3-4 servings weekly
+* GI range - 28-40
+* Serving - ½ cup equals 15g carb, 6-8g fiber, 7-9g protein
+
+Nuts and Seeds
+* 1-2 servings daily
+* Serving - ¼ cup nuts or 2 tablespoons seeds
+* Benefit - 20-30% cardiovascular risk reduction
+
+Lean Proteins
+* Each meal
+* Target - 1.0-1.2g per kg body weight
+* Distribution - 20-30g per meal
+
+Healthy Fats
+* 25-35% of daily calories
+* Prioritize olive oil, avocado, nuts, fatty fish
+* Omega-3 target - 250-500mg EPA plus DHA daily
+
+
+SECTION 3 - PHYSICAL ACTIVITY
+Aerobic Activity Requirements
+* Weekly target - 150 minutes moderate or 75 minutes vigorous
+* Spread across at least 3 days
+* No more than 2 consecutive inactive days
+
+Resistance Training
+* Frequency - 2-3 days per week
+* Non-consecutive days
+* 8-10 exercises covering major muscle groups
+
+Flexibility and Balance
+* 2-3 times per week
+* Especially important for adults over 65
+
+Safety Considerations
+* Do not exercise if glucose >250 mg/dL with ketones
+* Delay exercise if glucose >300 mg/dL
+* Carry fast-acting carbohydrates
+
+
+SECTION 4 - GLUCOSE MONITORING
+Self-Monitoring Blood Glucose
+* Intensive insulin therapy - 4-6 checks daily
+* Basal insulin - 1-2 checks daily
+* Non-insulin therapy - 2-4 times weekly
+
+Continuous Glucose Monitoring
+* Time in range target - >70%
+* Time below range - <4%
+* Time above range - <25%
+
+HbA1c Testing
+* Every 3 months if not at goal
+* Every 6 months if stable
+
+
+SECTION 5 - PSYCHOSOCIAL CARE
+Routine Assessment
+* At diagnosis
+* Annually
+* When treatment goals not met
+
+Key Areas
+* Diabetes distress
+* Depression and anxiety
+* Cognitive impairment
+* Eating disorders
+
+
+SECTION 6 - DSMES(Data stream management system)
+Core Principles
+* Recommended for all individuals with diabetes
+* Improves HbA1c by 0.5-1.0%
+
+Critical Times
+* At diagnosis
+* Annually
+* When complications arise
+* During transitions in care
+
+
+SECTION 7 - MEDICATION MANAGEMENT
+General Principles
+* Individualized treatment
+* Intensify if HbA1c not at goal after 3 months
+
+Metformin
+* First-line for Type 2 diabetes
+* HbA1c reduction - 1.0-1.5%
+
+Additional Medications
+* GLP-1 receptor agonists
+* SGLT-2 inhibitors
+* Insulin
+
+
+SECTION 8 - COMPLICATION SCREENING
+Annual Screenings
+* Eye exam
+* Kidney function tests
+* Foot exam
+* Lipid panel
+* Blood pressure
+
+
+
+SECTION 9 - HYPOGLYCEMIA MANAGEMENT
+ Hypoglycemia - Blood glucose <70 mg/dL
+
+SEVERITY LEVELS
+  Level 1 - Blood glucose <70 mg/dL and ≥54 mg/dL
+  * Symptoms - Hunger, sweating, tremor, palpitations, anxiety
+  * Action - Immediate carbohydrate intake required
+  Level 2 - Blood glucose <54 mg/dL
+  * Clinical significance - Serious hypoglycemia
+  * Symptoms - Confusion, blurred vision, weakness, behavioral changes
+  * Action - Immediate treatment and medical supervision
+  Level 3 - Severe hypoglycemia
+   * Definition - Cognitive impairment requiring external assistance
+  * Blood glucose value - May be unknown
+  * Action - Emergency intervention required
+
+SEVERE HYPOGLYCEMIA MANAGEMENT
+* Glucagon administration - Injectable or nasal formulation
+* Emergency response - Call emergency services if unconscious or seizures occur
+* Post-event evaluation - Review insulin dosing and meal timing
+
+
+SECTION 10 - SPECIAL POPULATIONS
+ POPULATION - Older Adults
+* Age group - ≥65 years
+* Glycemic target (HbA1c) -
+* Healthy, few comorbidities - 7.0–7.5%
+ * Multiple comorbidities or functional impairment - 7.5–8.0%
+ * Very complex health status or limited life expectancy - 8.0–8.5%
+* Primary clinical focus - Hypoglycemia prevention
+* High-risk medications - Insulin, sulfonylureas
+* Recommended strategy - Simplify regimens, avoid tight control, prioritize safety
+* Monitoring frequency - Based on treatment intensity and cognitive status
+
+ POPULATION - Pregnancy (Pre-existing Diabetes or Gestational Diabetes)
+* Pregnancy status - Confirmed
+ Glycemic targets :
+  * Fasting glucose - ≤95 mg/dL
+  * 1-hour postprandial - ≤140 mg/dL
+  * 2-hour postprandial - ≤120 mg/dL
+  * HbA1c goal - <6.0% if achievable without hypoglycemia
+* Preferred treatment - Insulin therapy
+* Medications to avoid - Most oral antihyperglycemics (unless clinically justified)
+* Monitoring frequency - Fasting and postprandial daily
+* Primary risks - Fetal macrosomia, preeclampsia, neonatal hypoglycemia
+* Nutrition focus - Controlled carbohydrate intake with frequent small meals
+
+ POPULATION - Children and Adolescents
+* Age group - <18 years
+* Diabetes type - Predominantly Type 1, increasing Type 2 incidence
+* Glycemic target (HbA1c) - <7.0%
+* Time in range (CGM) - >70% (70–180 mg/dL)
+* Hypoglycemia threshold - <70 mg/dL
+* Special considerations - Growth, puberty-related insulin resistance
+* Recommended approach - Family-centered care and diabetes education
+* Monitoring frequency - Multiple daily glucose checks or continuous glucose monitoring
+
+SECTION 11 - TECHNOLOGY IN DIABETES MANAGEMENT
+* Continuous glucose monitors
+* Insulin pumps
+* Digital health applications
+
+
